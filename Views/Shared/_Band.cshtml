@@ -1,0 +1,23 @@
+@model ETicaret.Models.IndexViewModel;
+
+<div class="banner-section spad">
+        <div class="container-fluid">
+            <div class="row">
+
+@if(Model.Bands?.Count() > 0){
+    @foreach(var item in Model.Bands){
+                <div class="col-lg-4">
+                    <a href="@item.Url" target="@item.Target">
+                    <div class="single-banner">
+                        <img src="/upload/images/@item.Image.@item.Extension" alt="">
+                        <div class="inner-text">
+                            <h4>@item.Title</h4>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+    }
+}
+            </div>
+        </div>
+    </div>

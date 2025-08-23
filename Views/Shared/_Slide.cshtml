@@ -1,0 +1,27 @@
+@model ETicaret.Models.IndexViewModel;
+
+    <section class="hero-section">
+        <div class="hero-items owl-carousel">
+
+@if(Model.Slides?.Count() > 0){
+    @foreach(var item in Model.Slides){
+            <div class="single-hero-items set-bg" data-setbg="/upload/images/@item.Image.@item.Extension">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-5">
+                            <span>@item.Subtitle</span>
+                            <h1>@item.Title</h1>
+                            <p>@item.Headline</p>
+                            <a href="#" class="primary-btn">@item.ButtonText</a>
+                        </div>
+                    </div>
+                    <div class="off-card">
+                        @Html.Raw(item.OffCard)
+                    </div>
+                </div>
+            </div>
+    }
+}
+
+        </div>
+    </section>

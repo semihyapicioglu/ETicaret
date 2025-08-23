@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+
+@{await Html.RenderPartialAsync("Admin/_Header");};
+
+<body class="bg-gradient-primary">
+
+@RenderBody();
+
+@{await Html.RenderPartialAsync("Admin/_LoginScripts");};
+
+</body>
+
+</html>
