@@ -2220,3 +2220,4 @@
 /Users/semihyapicioglu/Documents/Projects/ETicaret/obj/Debug/net9.0/compressed/3emacg3qsu-t0knxd0p3j.gz
 /Users/semihyapicioglu/Documents/Projects/ETicaret/obj/Debug/net9.0/compressed/10e6r3754j-9rqdqbz9l5.gz
 /Users/semihyapicioglu/Documents/Projects/ETicaret/bin/Debug/net9.0/System.Security.Permissions.dll
+/Users/semihyapicioglu/Documents/Projects/ETicaret/obj/Debug/net9.0/ETicaret.sourcelink.json

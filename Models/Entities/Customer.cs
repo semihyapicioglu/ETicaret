@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace ETicaret.Models.Entities;
 
-public partial class Customer
+public partial class Customer : IEntity
 {
     public int Id { get; set; }
 

@@ -111,7 +111,7 @@ public partial class EticaretContext : DbContext
             entity.HasIndex(e => e.StreetId, "FK_Address_Street");
 
             entity.Property(e => e.Id)
-                .ValueGeneratedNever()
+                .ValueGeneratedOnAdd()
                 .HasColumnName("ID");
             entity.Property(e => e.Adress).HasColumnType("text");
             entity.Property(e => e.CityId).HasColumnName("CityID");
@@ -546,7 +546,7 @@ public partial class EticaretContext : DbContext
             entity.Property(e => e.Lastname).HasMaxLength(50);
             entity.Property(e => e.Linkedin).HasMaxLength(50);
             entity.Property(e => e.Name).HasMaxLength(255);
-            entity.Property(e => e.Password).HasMaxLength(50);
+            entity.Property(e => e.Password).HasMaxLength(255);
             entity.Property(e => e.PasswordNew).HasMaxLength(50);
             entity.Property(e => e.PasswordNewConfirm).HasMaxLength(50);
             entity.Property(e => e.Phone).HasMaxLength(50);
